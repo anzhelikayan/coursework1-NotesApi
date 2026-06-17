@@ -1,0 +1,53 @@
+@baseUrl = http://localhost:5080
+@userId = replace-with-user-id
+@categoryId = replace-with-category-id
+@noteId = replace-with-note-id
+
+GET {{baseUrl}}/
+
+###
+
+POST {{baseUrl}}/api/users
+Content-Type: application/json
+
+{
+  "userName": "student",
+  "displayName": "Course Student",
+  "email": "student@example.com"
+}
+
+###
+
+POST {{baseUrl}}/api/categories
+Content-Type: application/json
+
+{
+  "name": "Study",
+  "color": "#3366FF"
+}
+
+###
+
+POST {{baseUrl}}/api/notes
+Content-Type: application/json
+
+{
+  "ownerId": "{{userId}}",
+  "categoryId": "{{categoryId}}",
+  "title": "Prepare coursework",
+  "content": "Write Web API and unit tests.",
+  "isPinned": true
+}
+
+###
+
+GET {{baseUrl}}/api/notes?search=coursework&isArchived=false
+
+###
+
+PATCH {{baseUrl}}/api/notes/{{noteId}}/archive
+Content-Type: application/json
+
+{
+  "isArchived": true
+}

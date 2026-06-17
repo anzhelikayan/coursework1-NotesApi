@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotesApi", "NotesApi\NotesApi.csproj", "{A3A5A944-344D-4A1F-8D2E-59A5C178D01D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotesApi.Tests", "NotesApi.Tests\NotesApi.Tests.csproj", "{3D244A71-1F4B-4F74-AAC6-4E931814E9BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3A5A944-344D-4A1F-8D2E-59A5C178D01D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3A5A944-344D-4A1F-8D2E-59A5C178D01D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3A5A944-344D-4A1F-8D2E-59A5C178D01D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3A5A944-344D-4A1F-8D2E-59A5C178D01D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D244A71-1F4B-4F74-AAC6-4E931814E9BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D244A71-1F4B-4F74-AAC6-4E931814E9BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D244A71-1F4B-4F74-AAC6-4E931814E9BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D244A71-1F4B-4F74-AAC6-4E931814E9BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
